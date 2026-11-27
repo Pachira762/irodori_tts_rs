@@ -1,0 +1,10 @@
+[package]
+name = "irodori_tts_cli"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = { workspace = true }
+irodori_tts = { path = "../irodori_tts" }
+hound = "3.5.1"
+clap = {version="4.6.8", features = ["derive"]}

@@ -1,0 +1,10 @@
+[build]
+rustflags = ["-C", "target-cpu=native"]
+
+[env]
+NVCC_APPEND_FLAGS = "-allow-unsupported-compiler"
+CL = "/utf-8 /Zc:preprocessor"
+CUDA_COMPUTE_CAP = "80"
+
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]

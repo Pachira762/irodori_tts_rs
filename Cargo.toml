@@ -1,0 +1,9 @@
+[workspace]
+members = ["irodori_tts", "irodori_tts_kernels", "irodori_tts_cli"]
+resolver = "3"
+
+[workspace.dependencies]
+anyhow = "1"
+candle = { git = "https://github.com/huggingface/candle.git", package = "candle-core", version = "0.11.1", features = ["cuda", "cudnn"] }
+candle-nn = { git = "https://github.com/huggingface/candle.git", version = "0.11.1", features = ["cuda", "cudnn"] }
+candle-flash-attn = { git = "https://github.com/huggingface/candle.git", version = "0.11.1", features = ["cudnn"] }

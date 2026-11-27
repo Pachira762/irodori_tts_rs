@@ -1,0 +1,16 @@
+[package]
+name = "irodori_tts_kernels"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+candle = {workspace = true }
+half = { version = "2.5.0", features = [
+    "num-traits",
+    "use-intrinsics",
+    "rand_distr",
+    "zerocopy"
+] }
+
+[build-dependencies]
+cudaforge = "0.1.2"
